@@ -1,3 +1,5 @@
+# PCUT: Plain C unit testing
+
 PCUT is a very simple library (framework) for unit testing of C code.
 PCUT itself is written in plain C and the main target when writing the
 library was easiness of use.
