@@ -15,6 +15,13 @@ Following functionality is available:
 
 The library is developed on Linux but it shall run in any decent environment with standard C library. Running under Windows was tested through [MinGW](http://www.mingw.org/) only.
 
+Short example follows, if you want to learn more, following pages might help you.
+
+* [[Few notes how to build PCUT|Building]]
+* [[Short tutorial to help you start using PCUT|Tutorial]]
+* [[Available assert macros for the tests|Asserts]]
+* Creating test-suites or splitting the sources into more files (TBD)
+
 ## Example
 Below is complete source code for a test checking (lamely) the function `atoi()`.
 
