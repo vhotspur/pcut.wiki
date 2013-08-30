@@ -11,7 +11,7 @@ Running `make samples` would launch the provided self-tests. Part of the output 
 	./suites.out ok.
 	...
 
-At the moment, automatic installation is not possible. If you want to install PCUT in a system-wide manner, copy all the headers from `include/' to your standard include directory (typically `/usr/include`) and copy the `libpcut.a` to library directory (`/usr/lib`).
+At the moment, automatic installation is not possible. If you want to install PCUT in a system-wide manner, copy all the headers from `include/` to your standard include directory (typically `/usr/include`) and copy the `libpcut.a` to library directory (`/usr/lib`).
 
 ## Windows
 
