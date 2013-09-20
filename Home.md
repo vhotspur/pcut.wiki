@@ -20,7 +20,8 @@ Short example follows, if you want to learn more, following pages might help you
 * [[Few notes how to build PCUT|Building]]
 * [[Short tutorial to help you start using PCUT|Tutorial]]
 * [[Available assert macros for the tests|Asserts]]
-* Creating test-suites or splitting the sources into more files (TBD)
+* [[Creating test-suites|Suites]]
+* Splitting the sources into more files (TBD)
 
 ## Example
 Below is complete source code for a test checking (lamely) the function `atoi()`.
