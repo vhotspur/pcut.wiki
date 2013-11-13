@@ -5,14 +5,23 @@ I admit that the installation process is still very rudimentary if not-existent.
 ## Linux
 Simply running `make` shall build the library. New file, `libpcut.a` would appear in the root directory of the PCUT repository.
 
-Running `make samples` would launch the provided self-tests. Part of the output shall be following lines stating that the produced output does not differ from the expected one:
+Running `make check` would launch the provided self-tests. Part of the output shall be following lines stating that the produced output does not differ from the expected one:
 
 	./simple.out ok.
 	./suites.out ok.
 	...
 
-At the moment, automatic installation is not possible. If you want to install PCUT in a system-wide manner, copy all the headers from `include/` to your standard include directory (typically `/usr/include`) and copy the `libpcut.a` to library directory (`/usr/lib`).
+At the moment, only very simple installation is possible.
+The target `install` of the default `Makefile` will install the library and the headers into `/usr/local/lib` and `/usr/local/include/pcut`.
+If you wish to install somewhere else, you can override the `PREFIX`, `LIBDIR` or `INCLUDEDIR` variables in the Makefile.
+For package maintainers, `DESTDIR` variable can be used in a standard manner.
 
 ## Windows
 
-No automated script yet. But compiling `src/*.c`, `src/os/stdc.c` and `src/os/generic.c` should work.
+Currently, only project files for
+[Bloodshed Dev-C++](http://www.bloodshed.net/devcpp.html)/[Orwell Dev-C++](http://orwelldevcpp.blogspot.cz/)
+are available.
+Copy the `contrib/pcut.dev` to the root directory of the repository checkout and you are ready to go.
+Compiling shall work automatically from the editor and tests shall be built as well.
+
+Otherwise, no automated script is available yet. But compiling `src/*.c`, `src/os/stdc.c` and `src/os/generic.c` should work.
