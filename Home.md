@@ -22,6 +22,7 @@ Short example follows, if you want to learn more, following pages might help you
 * [[Available assert macros for the tests|Asserts]]
 * [[Creating test-suites|Suites]]
 * Splitting the sources into more files (TBD)
+* [[Testing PCUT: description of tests provided with the framework|SelfCheck]]
 
 ## Example
 Below is complete source code for a test checking (lamely) the function `atoi()`.
