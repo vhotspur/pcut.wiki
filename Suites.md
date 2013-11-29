@@ -4,7 +4,7 @@ With PCUT it is possible to split the tests into different groups, called test s
 
 ## Creating a suite
 
-To create a new suite, use the `PCUT_TEST_SUITE` macro. It has a single string argument describing the suite.
+To create a new suite, use the `PCUT_TEST_SUITE` macro. It has a single identifier argument describing the suite.
 All tests after this macro (prior another invocation of this macro) belong to a new suite.
 Short example follows:
 
@@ -12,7 +12,7 @@ Short example follows:
 #include <pcut/test.h>
 PCUT_INIT
 
-PCUT_TEST_SUITE("Suite #1");
+PCUT_TEST_SUITE(Suite_1);
 
 PCUT_TEST(test_one) { }
 PCUT_TEST(test_two) { }
@@ -24,10 +24,10 @@ Adding the test suite will slightly change the output but for single suite there
 
 ```tap
 1..2
-#> Starting suite Suite #1.
+#> Starting suite Suite_1.
 ok 1 test_one
 ok 2 test_two
-#> Finished suite Suite #1 (failed 0 of 2).
+#> Finished suite Suite_1 (failed 0 of 2).
 ```
 
 
@@ -46,7 +46,7 @@ PCUT_INIT
 static char *buffer = NULL;
 #define BUFFER_SIZE 512
 
-PCUT_TEST_SUITE("snprintf")
+PCUT_TEST_SUITE(snprintf)
 
 PCUT_TEST_BEFORE {
 	buffer = malloc(BUFFER_SIZE);
@@ -63,7 +63,7 @@ PCUT_TEST(snprintf) {
 	PCUT_ASSERT_STR_EQUALS("56-abcd", buffer);
 }
 
-PCUT_TEST_SUITE("no_setup_or_teardown")
+PCUT_TEST_SUITE(no_setup_or_teardown)
 
 PCUT_TEST(whatever) {
 	PCUT_ASSERT_NULL(buffer);
