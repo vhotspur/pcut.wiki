@@ -1,6 +1,6 @@
-# Available `assert` macros
+# Available assert macros
 
-Following macros shall be used when checking operation results. Do not use the standard `assert` macro in the tests. First of all, it may not end the test at all and also, the printed message would not recognized as error but merely as a standard output.
+Following macros shall be used when checking operation results. Do not use the standard `assert()` macro in the tests. First of all, it may not end the test at all and also, the printed message would not be recognized as an error but merely as a standard output.
 
 <dl>
 <dt><code>PCUT_ASSERT_EQUALS(expected, actual)</code></dt>
