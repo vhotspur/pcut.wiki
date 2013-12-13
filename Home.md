@@ -21,7 +21,7 @@ Short example follows, if you want to learn more, following pages might help you
 * [[Short tutorial to help you start using PCUT|Tutorial]]
 * [[Available assert macros for the tests|Asserts]]
 * [[Creating test-suites|Suites]]
-* Splitting the sources into more files (TBD)
+* [[Splitting the tests into more files|MultipleSources]]
 * [[Testing PCUT: description of tests provided with the framework|SelfCheck]]
 
 ## Example
