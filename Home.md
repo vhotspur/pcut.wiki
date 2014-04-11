@@ -44,7 +44,7 @@ Below is complete source code for a test checking (lamely) the function `atoi()`
 		PCUT_ASSERT_INT_EQUALS(-273, atoi("-273"));
 	}
 	
-	PCUT_MAIN
+	PCUT_MAIN()
 
 There is no need to preprocess this source code. Just compile/link it against `libpcut` and it would produce executable that would run these 3 tests. The output produced would look like this.
 
