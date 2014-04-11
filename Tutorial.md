@@ -11,14 +11,14 @@ Following code must be present (with single alternation mentioned later at multi
 ```c
 #include <pcut/test.h>
 PCUT_INIT
-PCUT_MAIN
+PCUT_MAIN()
 ```
 
 The meaning of the individual lines is following.
 
 1. First, we need to include the header that defines the PCUT-related macros.
 2. Next, PCUT is initialized. This creates some global variables etc. and it must be used before any other PCUT macro.
-3. `PCUT_MAIN` is the terminating macro - it expands to `main()` and ensures that the produced binary actually runs all the tests.
+3. `PCUT_MAIN()` is the terminating macro - it expands to `main()` and ensures that the produced binary actually runs all the tests.
 
 Assuming this text is stored in `empty.c`, following command would compile the code on Linux and produce an `empty` executable. The output is in [Test-Anything-Protocol](http://testanything.org/) format and is thus very brief:
 
@@ -31,7 +31,7 @@ $
 
 ## Adding a test
 
-Adding a new test is very straightforward: the `PCUT_TEST` macro handles most of the work, you just append the actual code as it would declare a function (which it actually does, among other things). The code has to be placed between `PCUT_INIT` and `PCUT_MAIN`.
+Adding a new test is very straightforward: the `PCUT_TEST` macro handles most of the work, you just append the actual code as it would declare a function (which it actually does, among other things). The code has to be placed between `PCUT_INIT` and `PCUT_MAIN()`.
 
 ```c
 PCUT_TEST(empty) {
