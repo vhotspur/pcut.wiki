@@ -17,7 +17,7 @@ PCUT_TEST_SUITE(Suite_1);
 PCUT_TEST(test_one) { }
 PCUT_TEST(test_two) { }
 
-PCUT_MAIN
+PCUT_MAIN()
 ```
 
 Adding the test suite will slightly change the output but for single suite there is no other difference:
@@ -69,6 +69,6 @@ PCUT_TEST(whatever) {
 	PCUT_ASSERT_NULL(buffer);
 }
 
-PCUT_MAIN
+PCUT_MAIN()
 ```
 
