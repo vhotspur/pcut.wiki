@@ -44,5 +44,5 @@ PCUT_INIT
 PCUT_IMPORT(sum_suite);
 PCUT_IMPORT(product_suite);
 
-PCUT_MAIN
+PCUT_MAIN()
 ```
