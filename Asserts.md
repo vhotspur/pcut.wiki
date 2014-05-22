@@ -7,7 +7,7 @@ Following macros shall be used when checking operation results. Do not use the s
 <dd>Generic macro for testing two values. Operator <code>==</code> must work on them.</dd>
 <dt><code>PCUT_ASSERT_INT_EQUALS(expected, actual)</code></dt>
 <dd>Tests that both integers are the same.</dd>
-<dt><code>PCUT_ASSERT_DOUBLE_EQUALS(expected, actual, epsilon)</code><dt>
+<dt><code>PCUT_ASSERT_DOUBLE_EQUALS(expected, actual, epsilon)</code></dt>
 <dd>Tests that both doubles are roughly the same.</dd>
 <dt><code>PCUT_ASSERT_STR_EQUALS(expected, actual)</code></dt>
 <dd>Tests that both strings are the same.</dd>
