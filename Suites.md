@@ -9,7 +9,7 @@ All tests after this macro (prior another invocation of this macro) belong to a 
 Short example follows:
 
 ```c
-#include <pcut/test.h>
+#include <pcut/pcut.h>
 PCUT_INIT
 
 PCUT_TEST_SUITE(Suite_1);
@@ -38,7 +38,7 @@ Suites start to be interesting when we need to execute some code before the actu
 TODO: describe in more detail
 
 ```c
-#include <pcut/test.h>
+#include <pcut/pcut.h>
 #include <stdlib.h>
 
 PCUT_INIT
