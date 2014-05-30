@@ -27,7 +27,7 @@ Short example follows, if you want to learn more, following pages might help you
 ## Example
 Below is complete source code for a test checking (lamely) the function `atoi()`.
 
-	#include <pcut/test.h>
+	#include <pcut/pcut.h>
 	#include <stdlib.h>
 
 	PCUT_INIT
