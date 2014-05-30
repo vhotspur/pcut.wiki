@@ -12,7 +12,7 @@ There is no limit how many suites you want to have in a single file.
 In this example, each file contains just one suite.
 
 ```c
-#include <pcut/test.h>
+#include <pcut/pcut.h>
 PCUT_INIT
 PCUT_TEST_SUITE(sums);
 PCUT_TEST(add_zero) {
@@ -23,7 +23,7 @@ PCUT_EXPORT(sum_suite);
 ```
 
 ```c
-#include <pcut/test.h>
+#include <pcut/pcut.h>
 PCUT_INIT
 PCUT_TEST_SUITE(products);
 PCUT_TEST(multiply_zero) {
@@ -37,7 +37,7 @@ The main file then consists of import statements only.
 But nothing prevents you from mixing imports with normal tests etc.
 
 ```c
-#include <pcut/test.h>
+#include <pcut/pcut.h>
 
 PCUT_INIT
 
