@@ -9,7 +9,7 @@ All the examples are expected to be created inside `tut/` directory inside PCUT 
 Following code must be present (with single alternation mentioned later at multi-source-files tests) in each source code with PCUT tests:
 
 ```c
-#include <pcut/test.h>
+#include <pcut/pcut.h>
 PCUT_INIT
 PCUT_MAIN()
 ```
