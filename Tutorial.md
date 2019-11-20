@@ -49,7 +49,7 @@ ok 1 empty
 
 This TAP output tells that there was one test run and its result was `ok`. The comments denotes that the test was part of a default test suite.
 
-As was already mentioned the `PCUT_TEST` actually start a function. As the name of the function is used the parameter, prefixed with `test_`. Thus, when adding other tests you need to use unique naming.
+As was already mentioned the `PCUT_TEST` actually start a function. As the name of the function is used the parameter, prefixed with `pcut_test__`. Thus, when adding other tests you need to use unique naming.
 
 ## Adding assertions
 Empty test does not test much. You need to add some assertions (see [[here|Asserts]] for complete list) comparing expectations with the real (computed) output. In our example we would use one specifically targeted at integers: `PCUT_ASSERT_INT_EQUALS`.
